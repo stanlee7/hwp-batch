@@ -1,13 +1,18 @@
 # HWP 배치 (HwpBatch)
 
+> **수료증·공문 수백 장을 한/글에서 한 장씩 고치고, PDF로 하나씩 저장하던 일을 한 번에 끝냅니다.**
+
 한컴오피스 한/글 문서를 **대량 생성·일괄 변환**하는 무료 Windows 프로그램입니다.
 API 키·서버·인터넷 연결 없이 100% 내 PC에서만 동작합니다.
 
-## 다운로드
+## 사용 모습
 
-👉 **[최신 버전 다운로드 (Releases)](https://github.com/stanlee7/hwp-batch/releases/latest)**
+<!-- 사용 GIF 준비 중 -->
 
-zip을 받아 압축을 풀고 `HwpBatch.exe`를 실행하면 됩니다. 별도 설치 과정이 없습니다.
+## 내려받기
+
+- 👉 **[최신 버전 다운로드 (Releases)](https://github.com/stanlee7/hwp-batch/releases/latest)** — zip을 풀고 `HwpBatch.exe` 실행, 별도 설치 없음
+- 소개 페이지: [hwp-batch.vercel.app](https://hwp-batch.vercel.app)
 
 ## 주요 기능
 
@@ -36,6 +41,10 @@ zip을 받아 압축을 풀고 `HwpBatch.exe`를 실행하면 됩니다. 별도 
 **Q. 문서가 외부로 전송되나요?**
 아니요. 모든 처리는 로컬에서만 이루어지며 네트워크 통신이 없습니다.
 
-## 문의
+## 버그 제보
 
 버그 제보·기능 제안은 [Issues](https://github.com/stanlee7/hwp-batch/issues)에 남겨주세요.
+
+## 우리 팀에 도입·교육이 필요하면
+
+에이전엘은 기업·기관 AI 교육과 AX 업무 도구 구축을 합니다. 이 도구를 팀 업무에 맞게 적용하거나 사용 교육이 필요하면 → [에이전엘 견적 요청](https://agenaile.com/?utm_source=github&utm_medium=readme&utm_campaign=tools&utm_content=hwp-batch#quote)
