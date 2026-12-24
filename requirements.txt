@@ -1,0 +1,4 @@
+pyhwpx
+pywin32
+openpyxl
+PySide6

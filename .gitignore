@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tests/work/
+샘플/출력/
+dist/
+build/
+keys/
+*.pem
+*.key
+.env

@@ -30,6 +30,24 @@ API 키·서버·인터넷 연결 없이 100% 내 PC에서만 동작합니다.
 2. **대량 생성**: HWP 템플릿에 `{{이름}}` `{{날짜}}` 같은 자리표시를 넣고, 같은 컬럼명을 가진 엑셀 파일과 함께 지정 → 출력 형식(HWP/PDF) 선택 → 실행
 3. **일괄 변환**: 변환할 HWP 파일들(또는 폴더)을 추가 → 대상 형식 선택 → 실행
 
+## 소스로 실행하기
+
+Windows와 한컴오피스 한/글, Python 3.10 이상이 필요합니다.
+
+```
+pip install -r requirements.txt
+python app.py
+```
+
+연습용 파일은 `샘플/` 폴더에 있습니다(명단은 모두 가상 인물입니다).
+
+- `hwpbatch/engine.py`: 한/글 제어, 엑셀 읽기, 파일 이름 만들기
+- `hwpbatch/gui.py`: 화면
+- `tests/smoke_gui.py`: 화면 시험 (한/글 없이 실행 가능)
+- `tests/e2e_engine.py`: 문서 생성과 변환 시험 (한/글 필요)
+
+exe로 묶으려면 `pip install pyinstaller` 뒤 `pyinstaller HwpBatch.spec`을 실행합니다.
+
 ## 자주 묻는 질문
 
 **Q. Windows Defender / 백신이 경고해요.**
