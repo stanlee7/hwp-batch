@@ -17,7 +17,7 @@ a = Analysis(
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
-    excludes=['scipy', 'numba', 'llvmlite', 'matplotlib', 'IPython', 'tkinter', 'fsspec', 'pygments', 'jinja2'],
+    excludes=['scipy', 'numba', 'llvmlite', 'matplotlib', 'IPython', 'tkinter', 'fsspec', 'pygments', 'jinja2', 'pyarrow'],
     noarchive=False,
     optimize=0,
 )
