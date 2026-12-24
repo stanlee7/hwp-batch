@@ -63,6 +63,11 @@ exe로 묶으려면 `pip install pyinstaller` 뒤 `pyinstaller HwpBatch.spec`을
 
 버그 제보·기능 제안은 [Issues](https://github.com/stanlee7/hwp-batch/issues)에 남겨주세요.
 
+## 라이선스
+
+소스 코드는 [MIT 라이선스](LICENSE)입니다. 누구나 쓰고, 고치고, 다시 배포할 수 있습니다.
+화면은 PySide6(LGPL-3.0)로 만들었고, 배포용 zip 안에 별도 파일로 들어 있습니다. 한컴오피스 한/글은 포함하지 않습니다.
+
 ## 우리 팀에 도입·교육이 필요하면
 
 에이전엘은 기업·기관 AI 교육과 AX 업무 도구 구축을 합니다. 이 도구를 팀 업무에 맞게 적용하거나 사용 교육이 필요하면 → [에이전엘 견적 요청](https://agenaile.com/?utm_source=github&utm_medium=readme&utm_campaign=tools&utm_content=hwp-batch#quote)
